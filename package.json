@@ -7,7 +7,9 @@
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "lint": "node --check src/app.js && node --check src/server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build": "node --check src/app.js && node --check src/server.js",
+    "audit": "pnpm audit --audit-level moderate"
   },
   "engines": {
     "node": ">=22.0.0",

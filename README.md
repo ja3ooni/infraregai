@@ -22,4 +22,15 @@ Health check: `http://localhost:3000/healthz`
 ```bash
 pnpm lint
 pnpm test
+pnpm build
+pnpm audit
 ```
+
+## Pull Request Required Checks
+
+Configure branch protection on `main` to require these GitHub Actions checks:
+
+- `lint`
+- `test`
+- `build`
+- `dependency-audit`
