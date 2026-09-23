@@ -2,6 +2,8 @@
 
 Bootstrap repository scaffold for onboarding and environment validation.
 
+Built by [Abdullah Al-Jauni](https://infratechton.com/) — AI consultant and infrastructure strategist based in Frankfurt, Germany.
+
 ## Prerequisites
 
 - Node.js 22+
